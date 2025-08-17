@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JIWAKI - Belleza Pura, Cuidado Natural</title>
+  <link rel="stylesheet" href="estilos.css">
+  <style>
+    .problema-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+      margin: 2rem auto;
+      max-width: 1200px;
+      padding: 1rem;
+    }
+
+    .problema-section img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .problema-section p {
+      font-size: 1rem;
+      color: #333;
+      line-height: 1.6;
+      background-color: #FDF7F9;
+      padding: 1rem;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .problema-section {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>JIWAKI</h1>
+    <p>Belleza pura, cuidado natural</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="equipo.html">¿Quienes Somos?</a>
+    <a href="nombre.html">¿Por qué "JIWAKI"?</a>
+    <a href="proposito.html">Nuestros Productos</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>¿Qué Problema Abordamos?</h2>
+    </section>
+
+    <section class="problema-section">
+      <img src="img/acne.jpg" alt="Adolescente con acné">
+      <p>
+        En la región Junín, provincia de Chanchamayo, distrito de Pichanaki, muchos adolescentes de entre 13 y 25 años enfrentan una realidad difícil: el acné y la resequedad en la piel son condiciones comunes que afectan tanto su salud física como emocional. Esta situación provoca incomodidad, picazón, inseguridad social y en muchos casos aislamiento. Según datos del MINSA, el 85% de los adolescentes sufre de acné y en casos severos puede dejar cicatrices permanentes.
+      </p>
+    </section>
+
+    <section class="problema-section">
+      <p>
+        Frente a esta problemática, los productos de belleza disponibles suelen ser agresivos, caros y con ingredientes artificiales que no siempre garantizan resultados seguros. Las familias deben elegir entre pagar precios elevados o recurrir a soluciones caseras que no siempre son efectivas. Esto revela una brecha de acceso a productos naturales, accesibles y de confianza. Nuestro emprendimiento busca cerrar esa brecha.
+      </p>
+      <img src="img/artificial.jpg" alt="Productos artificiales y costosos">
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 JIWAKI. Todos los derechos reservados.
+  </footer>
+</body>
+</html>

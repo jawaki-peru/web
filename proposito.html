@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JIWAKI - Belleza Pura, Cuidado Natural</title>
+  <link rel="stylesheet" href="estilos.css">
+  <style>
+    .lista-productos {
+      margin-top: 2rem;
+      position: relative;
+      padding-left: 2rem;
+    }
+
+    .item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .numero {
+      background: white;
+      border: 2px solid #a200a5;
+      color: black;
+      font-size: 2rem;
+      font-weight: bold;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      text-align: center;
+      line-height: 46px;
+      margin-right: 1rem;
+      z-index: 1;
+    }
+
+    .texto {
+      background: linear-gradient(to right, #a200a5, #b146b1);
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border-radius: 5px;
+      font-weight: bold;
+      flex-grow: 1;
+    }
+    .contenedor-producto-lista {
+      display: flex;
+      gap: 2rem;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+    }
+
+    .imagen-producto {
+      flex: 1;
+      max-width: 300px;
+    }
+
+    .imagen-producto img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      object-fit: contain;
+    }
+
+    .lista-productos {
+      flex: 2;
+      min-width: 250px;
+    }
+
+    .item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .numero {
+      background: white;
+      border: 2px solid #a200a5;
+      color: black;
+      font-size: 2rem;
+      font-weight: bold;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      text-align: center;
+      line-height: 46px;
+      margin-right: 1rem;
+      z-index: 1;
+    }
+
+    .texto {
+      background: linear-gradient(to right, #a200a5, #b146b1);
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border-radius: 5px;
+      font-weight: bold;
+      flex-grow: 1;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>JIWAKI</h1>
+    <p>Belleza pura, cuidado natural</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="equipo.html">¿Quienes Somos?</a>
+    <a href="problema.html">¿Qué Problema Abordamos?</a>
+    <a href="nombre.html">¿Por qué "JIWAKI"?</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Nuestros productos</h2>
+      <p>
+        Los jóvenes adultos de 15 a 32 años de edad, preocupados por la salud y apariencia de su piel, necesitan protegerse de los efectos dañinos del sol y mejorar su imagen sin recurrir a productos agresivos o costosos. La exposición constante al sol provoca daños visibles que generan inseguridad y temor a enfermedades graves como el cáncer de piel. Además, muchos productos en el mercado no ofrecen la seguridad ni la confianza necesarias.
+      </p>
+      <p>
+        Por eso, nuestro propósito es ofrecer alternativas naturales, seguras y accesibles para el cuidado de la piel, contribuyendo a una mejor autoestima y bienestar general.
+      </p>
+
+    <div class="contenedor-producto-lista">
+      <div class="imagen-producto">
+        <img src="img/producto.png" alt="Productos naturales para el cuidado de la piel">
+      </div>
+
+      <div class="lista-productos">
+        <div class="item">
+          <div class="numero">1</div>
+          <div class="texto">CREMAS PARA LA PIEL</div>
+        </div>
+        <div class="item">
+          <div class="numero">2</div>
+          <div class="texto">BLOQUEADORES</div>
+        </div>
+        <div class="item">
+          <div class="numero">3</div>
+          <div class="texto">MASCARILLAS</div>
+        </div>
+        <div class="item">
+          <div class="numero">4</div>
+          <div class="texto">MAQUILLAJE</div>
+        </div>
+      </div>
+    </div>
+
+
+  <footer>
+    &copy; 2025 JIWAKI. Todos los derechos reservados.
+  </footer>
+</body>
+</html>
